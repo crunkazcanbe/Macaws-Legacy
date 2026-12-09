@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:mystic_trapdoors","pattern":["A","B","A"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:jungle_planks"},"B":{"item":"mcwlegacy:trapdoor_print_mystic"}},"result":{"item":"mcwlegacy:jungle_mystic_trapdoor"}}

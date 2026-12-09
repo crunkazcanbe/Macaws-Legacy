@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:western","pattern":["  A","ABA","AAA"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:cherry_planks"},"B":{"type":"forge:ore_dict","ore":"mcwl:cherry_slab"}},"result":{"item":"mcwlegacy:cherry_western_door","count":3}}

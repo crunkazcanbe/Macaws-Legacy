@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:shoji","pattern":["BB","BB","AA"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:dark_oak_planks"},"B":{"type":"forge:ore_dict","ore":"mcwl:paper"}},"result":{"item":"mcwlegacy:dark_oak_japanese_door","count":3}}

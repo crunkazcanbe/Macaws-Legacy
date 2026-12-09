@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"engraved":"false"},"apply":{"model":"mcwlegacy:paths/stone/dark_prismarine_crystal_floor"}},{"when":{"engraved":"true"},"apply":{"model":"mcwlegacy:paths/stone_engraved/dark_prismarine_crystal_floor"}}]}

@@ -1,0 +1,1 @@
+{"type":"forge:ore_shaped","pattern":[" R ","IBI","IGI"],"key":{"R":{"type":"forge:ore_dict","ore":"dustRedstone"},"I":{"type":"forge:ore_dict","ore":"ingotIron"},"B":{"item":"minecraft:stone_button"},"G":{"type":"forge:ore_dict","ore":"dustGlowstone"}},"result":{"item":"mcwlegacy:garage_remote"}}

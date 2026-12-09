@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:paper_trapdoors","pattern":["A","B","A"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:mangrove_planks"},"B":{"item":"mcwlegacy:trapdoor_print_paper"}},"result":{"item":"mcwlegacy:mangrove_paper_trapdoor"}}

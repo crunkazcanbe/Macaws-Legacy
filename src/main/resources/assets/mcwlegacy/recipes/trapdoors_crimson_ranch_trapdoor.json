@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:ranch_trapdoors","pattern":["ABA","BBB","ABA"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:crimson_stem"},"B":{"type":"forge:ore_dict","ore":"mcwl:stick"}},"result":{"item":"mcwlegacy:crimson_ranch_trapdoor","count":2}}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:picket","pattern":["CBC","CAC"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:stick"},"B":{"type":"forge:ore_dict","ore":"mcwl:birch_planks"},"C":{"type":"forge:ore_dict","ore":"mcwl:birch_log"}},"result":{"item":"mcwlegacy:birch_picket_fence","count":3}}

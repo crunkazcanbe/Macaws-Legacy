@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:classic_trapdoors","pattern":["A","B","A"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:birch_planks"},"B":{"item":"mcwlegacy:trapdoor_print_classic"}},"result":{"item":"mcwlegacy:birch_classic_trapdoor"}}

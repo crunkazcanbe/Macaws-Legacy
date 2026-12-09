@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:hedge","pattern":["AA","AA"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:spruce_leaves"}},"result":{"item":"mcwlegacy:spruce_hedge","count":4}}

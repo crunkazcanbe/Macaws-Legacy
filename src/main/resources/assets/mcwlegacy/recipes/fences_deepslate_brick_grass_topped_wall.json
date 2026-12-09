@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:grass_topped","pattern":["BGB","AAA"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:deepslate_bricks"},"G":{"type":"forge:ore_dict","ore":"mcwl:dirt"},"B":{"type":"forge:ore_dict","ore":"mcwl:deepslate_tiles"}},"result":{"item":"mcwlegacy:deepslate_brick_grass_topped_wall","count":6}}

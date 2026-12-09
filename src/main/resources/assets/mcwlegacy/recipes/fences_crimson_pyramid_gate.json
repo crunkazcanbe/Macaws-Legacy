@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:pyramid","pattern":["ABA","ACA"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:stick"},"B":{"type":"forge:ore_dict","ore":"mcwl:crimson_stem"},"C":{"type":"forge:ore_dict","ore":"mcwl:crimson_planks"}},"result":{"item":"mcwlegacy:crimson_pyramid_gate"}}

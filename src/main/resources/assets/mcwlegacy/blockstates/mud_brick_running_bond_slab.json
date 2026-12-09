@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"type":"bottom"},"apply":{"model":"mcwlegacy:paths/stone/mud_brick_running_bond_slab"}},{"when":{"type":"double"},"apply":{"model":"mcwlegacy:paths/stone/mud_brick_running_bond"}},{"when":{"type":"top"},"apply":{"model":"mcwlegacy:paths/stone/mud_brick_running_bond_slab_top"}}]}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:grass_topped","pattern":["BGB","AAA"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:polished_diorite"},"G":{"type":"forge:ore_dict","ore":"mcwl:dirt"},"B":{"type":"forge:ore_dict","ore":"mcwl:diorite"}},"result":{"item":"mcwlegacy:diorite_grass_topped_wall","count":6}}

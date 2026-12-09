@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["ABA","ABA"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:iron_ingot"},"B":{"type":"forge:ore_dict","ore":"mcwl:glass_pane"}},"result":{"item":"mcwlegacy:metal_trapdoor","count":2}}

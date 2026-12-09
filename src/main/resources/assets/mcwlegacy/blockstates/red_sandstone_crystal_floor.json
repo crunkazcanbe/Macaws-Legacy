@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"engraved":"false"},"apply":{"model":"mcwlegacy:paths/stone/red_sandstone_crystal_floor"}},{"when":{"engraved":"true"},"apply":{"model":"mcwlegacy:paths/stone_engraved/red_sandstone_crystal_floor"}}]}

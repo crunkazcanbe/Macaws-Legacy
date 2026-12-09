@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"engraved":"false"},"apply":{"model":"mcwlegacy:paths/stone/mossy_stone_flagstone"}},{"when":{"engraved":"true"},"apply":{"model":"mcwlegacy:paths/stone_engraved/mossy_stone_flagstone"}}]}

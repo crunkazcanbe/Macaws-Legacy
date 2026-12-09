@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:grass_topped","pattern":["BGB","AAA"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:stone_bricks"},"G":{"type":"forge:ore_dict","ore":"mcwl:dirt"},"B":{"type":"forge:ore_dict","ore":"mcwl:cobblestone"}},"result":{"item":"mcwlegacy:stone_grass_topped_wall","count":6}}

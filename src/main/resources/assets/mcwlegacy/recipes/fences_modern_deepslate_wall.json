@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:modern","pattern":["ABA","AAA"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:polished_deepslate"},"B":{"type":"forge:ore_dict","ore":"mcwl:deepslate"}},"result":{"item":"mcwlegacy:modern_deepslate_wall","count":6}}

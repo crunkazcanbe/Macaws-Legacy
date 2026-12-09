@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:paper","pattern":["A","B","A"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:crimson_planks"},"B":{"item":"mcwlegacy:print_birch"}},"result":{"item":"mcwlegacy:crimson_paper_door"}}

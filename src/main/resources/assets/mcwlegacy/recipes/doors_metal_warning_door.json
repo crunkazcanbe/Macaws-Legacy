@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["ABA"],"key":{"B":{"item":"mcwlegacy:metal_windowed_door"},"A":{"type":"forge:ore_dict","ore":"mcwl:iron_nugget"}},"result":{"item":"mcwlegacy:metal_warning_door"}}

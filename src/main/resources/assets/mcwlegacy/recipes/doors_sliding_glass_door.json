@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["BA","BA","BA"],"key":{"B":{"type":"forge:ore_dict","ore":"mcwl:iron_ingot"},"A":{"type":"forge:ore_dict","ore":"mcwl:glass_pane"}},"result":{"item":"mcwlegacy:sliding_glass_door","count":2}}

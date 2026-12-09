@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"engraved":"false"},"apply":{"model":"mcwlegacy:paths/stone/cobbled_deepslate_windmill_weave"}},{"when":{"engraved":"true"},"apply":{"model":"mcwlegacy:paths/stone_engraved/cobbled_deepslate_windmill_weave"}}]}

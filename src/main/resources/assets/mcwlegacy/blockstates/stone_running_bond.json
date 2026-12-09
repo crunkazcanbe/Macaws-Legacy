@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"engraved":"false"},"apply":{"model":"mcwlegacy:paths/stone/stone_running_bond"}},{"when":{"engraved":"true"},"apply":{"model":"mcwlegacy:paths/stone_engraved/stone_running_bond"}}]}

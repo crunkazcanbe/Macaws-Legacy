@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:tropical","pattern":["A","B","A"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:warped_planks"},"B":{"item":"mcwlegacy:print_acacia"}},"result":{"item":"mcwlegacy:warped_tropical_door"}}

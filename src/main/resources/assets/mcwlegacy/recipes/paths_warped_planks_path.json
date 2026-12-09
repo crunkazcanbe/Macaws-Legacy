@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shapeless","group":"mcwlegacy:wooden_paths","ingredients":[{"type":"forge:ore_dict","ore":"mcwl:warped_slab"}],"result":{"item":"mcwlegacy:warped_planks_path","count":3}}

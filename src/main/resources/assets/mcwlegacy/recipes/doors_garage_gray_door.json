@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:garage","pattern":["BBB","BAB","BBB"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:gray_dye"},"B":{"item":"mcwlegacy:garage_white_door"}},"result":{"item":"mcwlegacy:garage_gray_door","count":8}}

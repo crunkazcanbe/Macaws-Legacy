@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:modern","pattern":["ABA","AAA"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:deepslate_bricks"},"B":{"type":"forge:ore_dict","ore":"mcwl:deepslate_tiles"}},"result":{"item":"mcwlegacy:modern_deepslate_brick_wall","count":6}}

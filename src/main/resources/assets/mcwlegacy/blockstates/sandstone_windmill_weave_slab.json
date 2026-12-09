@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"type":"bottom"},"apply":{"model":"mcwlegacy:paths/stone/sandstone_windmill_weave_slab"}},{"when":{"type":"double"},"apply":{"model":"mcwlegacy:paths/stone/sandstone_windmill_weave"}},{"when":{"type":"top"},"apply":{"model":"mcwlegacy:paths/stone/sandstone_windmill_weave_slab_top"}}]}

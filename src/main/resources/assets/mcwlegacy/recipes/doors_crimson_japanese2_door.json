@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:shoji_two","pattern":["BB","BB","AA"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:crimson_slab"},"B":{"type":"forge:ore_dict","ore":"mcwl:paper"}},"result":{"item":"mcwlegacy:crimson_japanese2_door","count":3}}

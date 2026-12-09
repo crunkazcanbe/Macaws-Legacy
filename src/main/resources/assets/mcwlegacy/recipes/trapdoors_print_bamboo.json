@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" A ","ABA"," A "],"key":{"B":{"type":"forge:ore_dict","ore":"mcwl:bamboo"},"A":{"type":"forge:ore_dict","ore":"mcwl:paper"}},"result":{"item":"mcwlegacy:trapdoor_print_bamboo","count":4}}

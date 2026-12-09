@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:portcullis","pattern":["AAA","BBB"],"key":{"A":{"type":"forge:ore_dict","ore":"fenceWood"},"B":{"type":"forge:ore_dict","ore":"mcwl:iron_ingot"}},"result":{"item":"mcwlegacy:wooden_portcullis","count":3}}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:whispering_trapdoors","pattern":["A","B","A"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:birch_planks"},"B":{"item":"mcwlegacy:trapdoor_print_whispering"}},"result":{"item":"mcwlegacy:birch_whispering_trapdoor"}}

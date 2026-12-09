@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" A ","ABA"," A "],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:paper"},"B":{"type":"forge:ore_dict","ore":"mcwl:mangrove_trapdoor"}},"result":{"item":"mcwlegacy:trapdoor_print_swamp","count":4}}

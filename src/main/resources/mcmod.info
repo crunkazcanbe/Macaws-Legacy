@@ -1,0 +1,11 @@
+[{
+  "modid": "mcwlegacy",
+  "name": "Macaw's Legacy",
+  "description": "Macaw's Doors, Fences and Walls, Paths and Pavings and Trapdoors for 1.12.2 with all their 1.20 content: 919 blocks (barn/stable/japanese/garage doors, portcullises, 179 trapdoors, picket/stockade/wired fences, hedges, wrought-iron fences and double gates, modern/railing/grass-topped walls, 300+ pavings, paths, stairs and slabs). Real Macaw's art and code-derived behaviour. Replaces the old 1.12 Macaw's Doors/Fences/Paths/Trapdoors (their worlds migrate).",
+  "version": "${version}",
+  "mcversion": "1.12.2",
+  "url": "https://github.com/sketchmacaw/MacawsModsIssues",
+  "authorList": ["sketchmacaw / Kikoz (Macaw's mods, MIT)", "Pride (1.12.2 port)"],
+  "credits": "Macaw's Doors, Fences and Walls, Paths and Pavings, Trapdoors by sketchmacaw (Kikoz) - MIT. Ported with AI (Claude Opus 5.5), directed by Josie.",
+  "dependencies": []
+}]

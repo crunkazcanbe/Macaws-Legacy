@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:prints","pattern":[" A ","ABA"," A "],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:paper"},"B":{"type":"forge:ore_dict","ore":"mcwl:spruce_door"}},"result":{"item":"mcwlegacy:print_spruce","count":4}}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["AAA","ABA","AAA"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:iron_nugget"},"B":{"item":"mcwlegacy:metal_door"}},"result":{"item":"mcwlegacy:metal_reinforced_door"}}

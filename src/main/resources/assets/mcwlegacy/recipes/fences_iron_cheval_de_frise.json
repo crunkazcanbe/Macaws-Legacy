@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:cheval","pattern":["BAB","B B"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:iron_nugget"},"B":{"type":"forge:ore_dict","ore":"mcwl:iron_ingot"}},"result":{"item":"mcwlegacy:iron_cheval_de_frise"}}

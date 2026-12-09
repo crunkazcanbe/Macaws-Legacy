@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:barn_trapdoors","pattern":["A","B"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:cherry_planks"},"B":{"item":"mcwlegacy:cherry_glass_trapdoor"}},"result":{"item":"mcwlegacy:cherry_barn_trapdoor"}}

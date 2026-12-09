@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:barn_trapdoors","pattern":["A","B"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:crimson_planks"},"B":{"item":"mcwlegacy:crimson_glass_trapdoor"}},"result":{"item":"mcwlegacy:crimson_barn_trapdoor"}}

@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"type":"bottom"},"apply":{"model":"mcwlegacy:paths/stone/blackstone_flagstone_slab"}},{"when":{"type":"double"},"apply":{"model":"mcwlegacy:paths/stone/blackstone_flagstone"}},{"when":{"type":"top"},"apply":{"model":"mcwlegacy:paths/stone/blackstone_flagstone_slab_top"}}]}

@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"flattened":"false"},"apply":{"model":"mcwlegacy:paths/soil/gravel_path_block"}},{"when":{"flattened":"true"},"apply":{"model":"mcwlegacy:paths/soil/flattened_gravel_path_block"}}]}

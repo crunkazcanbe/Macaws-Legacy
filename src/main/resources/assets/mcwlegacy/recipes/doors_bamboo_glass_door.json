@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:glassed","pattern":["AB","AB","AB"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:bamboo"},"B":{"type":"forge:ore_dict","ore":"mcwl:glass_pane"}},"result":{"item":"mcwlegacy:bamboo_glass_door"}}

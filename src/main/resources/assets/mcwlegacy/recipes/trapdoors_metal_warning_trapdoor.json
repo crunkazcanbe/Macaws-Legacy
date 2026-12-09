@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["ABA","ACA"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:iron_ingot"},"B":{"type":"forge:ore_dict","ore":"mcwl:yellow_dye"},"C":{"type":"forge:ore_dict","ore":"mcwl:black_dye"}},"result":{"item":"mcwlegacy:metal_warning_trapdoor"}}

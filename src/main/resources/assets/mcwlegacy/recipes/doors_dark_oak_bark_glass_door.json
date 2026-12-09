@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","group":"mcwlegacy:bark","pattern":["AB","BB","AB"],"key":{"A":{"type":"forge:ore_dict","ore":"mcwl:dark_oak_log"},"B":{"type":"forge:ore_dict","ore":"mcwl:glass"}},"result":{"item":"mcwlegacy:dark_oak_bark_glass_door","count":3}}

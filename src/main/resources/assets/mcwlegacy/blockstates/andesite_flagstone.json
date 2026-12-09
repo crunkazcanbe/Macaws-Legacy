@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"engraved":"false"},"apply":{"model":"mcwlegacy:paths/stone/andesite_flagstone"}},{"when":{"engraved":"true"},"apply":{"model":"mcwlegacy:paths/stone_engraved/andesite_flagstone"}}]}
